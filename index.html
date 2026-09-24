@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Koushik Das Gupta — Creative Editor & Motion Designer</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Syne:wght@400;500;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body class="grain scanlines">
+
+<!-- CUSTOM CURSOR -->
+<div id="cursor"></div>
+<div id="cursor-trail"></div>
+
+<!-- PRELOADER -->
+<div id="preloader">
+  <div class="pre-logo">KDG<span>.</span></div>
+  <div class="pre-bar-wrap"><div class="pre-bar" id="pre-bar"></div></div>
+  <div class="pre-pct" id="pre-pct">0%</div>
+</div>
+
+<!-- MOBILE NAV -->
+<div class="mobile-nav" id="mobile-nav">
+  <a href="#hero" onclick="closeMobileNav()">Home</a>
+  <a href="#about" onclick="closeMobileNav()">About</a>
+  <a href="#portfolio" onclick="closeMobileNav()">Portfolio</a>
+  <a href="#design" onclick="closeMobileNav()">Design</a>
+  <a href="#cases" onclick="closeMobileNav()">Case Studies</a>
+  <a href="#services" onclick="closeMobileNav()">Services</a>
+  <a href="#contact" onclick="closeMobileNav()">Contact</a>
+</div>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="nav-logo">KDG<span>.</span></div>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#design">Design</a>
+    <a href="#cases">Case Studies</a>
+    <a href="#results">Results</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <button class="nav-cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Hire Me</button>
+  <div class="hamburger" id="hamburger" onclick="toggleMobileNav()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- PARTICLES -->
+<canvas id="particles" style="position:fixed;top:0;left:0;pointer-events:none;z-index:1;"></canvas>
+
+<!-- ── HERO ── -->
+<section id="hero">
+  <div class="hero-haze"></div>
+  <div class="hero-number">Creative Professional — Based in India</div>
+  <h1 class="hero-title">
+    <span class="red">KOUSHIK</span><br>
+    <span class="outline">DAS</span><br>
+    GUPTA
+  </h1>
+  <p class="hero-subtitle">Visual Storyteller &nbsp;•&nbsp; Motion Designer &nbsp;•&nbsp; Graphic Designer </p>
+  <div class="hero-ctas">
+    <button class="btn-primary" onclick="document.getElementById('portfolio').scrollIntoView({behavior:'smooth'})">View Work</button>
+    <button class="btn-outline" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Contact</button>
+    <button class="btn-ghost" onclick="alert('Resume downloading...')">Download Resume</button>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    Scroll to Explore
+  </div>
+  <div class="hero-stats">
+    <div class="stat-item">
+      <div class="stat-num">2000+</div>
+      <div class="stat-label">Projects Delivered</div>
+    </div>
+    <div class="hero-line"></div>
+    <div class="stat-item">
+      <div class="stat-num">6+</div>
+      <div class="stat-label">Years Experience</div>
+    </div>
+    <div class="hero-line"></div>
+    <div class="stat-item">
+      <div class="stat-num">400+</div>
+      <div class="stat-label">Happy Clients</div>
+    </div>
+  </div>
+</section>
+
+<!-- ── ABOUT ── -->
+<section id="about">
+  <div class="section-tag reveal">01 — About</div>
+  <div class="about-grid">
+    <div>
+      <h2 class="section-heading reveal reveal-delay-1">THE MIND<br>BEHIND <span class="red">THE</span><br><span class="dim">FRAME.</span></h2>
+      <div class="section-divider reveal reveal-delay-2"></div>
+      <p class="about-intro reveal reveal-delay-3">
+        I'm <strong>Koushik Dasgupta</strong>, a multi-disciplinary creative professional specialising in video editing, motion design, and visual storytelling, Graphic Designer. With over 6 years of experience crafting content that converts, I blend cinematic sensibility with data-driven strategy.
+      </p>
+      <p class="text-muted reveal reveal-delay-4" style="font-size:0.9rem;line-height:1.8;">
+        From long-form Videos to punchy 30-second Meta ads — I engineer every frame to communicate, captivate, and convert. My work sits at the intersection of art and performance.
+      </p>
+      <div class="timeline reveal" style="margin-top:3rem;">
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div>
+            <div class="tl-year">2022 — 2024</div>
+            <div class="tl-role">Creative Head</div>
+            <div class="tl-company">Thrivecast Studious</div>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div>
+            <div class="tl-year">2024 — 2025</div>
+            <div class="tl-role">Senior Video Editor & Graphic Designer</div>
+            <div class="tl-company">Story Bizz Media</div>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div>
+            <div class="tl-year">2025 — 2026</div>
+            <div class="tl-role">Senior Editor & Graphic Designer</div>
+            <div class="tl-company">NextLadder</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="profile-visual reveal reveal-delay-2">
+        <div class="corner-accent corner-tl"></div>
+        <div class="corner-accent corner-br"></div>
+
+
+    <div class="profile-frame">
+    <img src="Image/Koushik.jpg"
+         alt="Koushik Dasgupta"
+         class="profile-image">
+
+    <div class="profile-badge">
+        <div class="profile-badge-text">
+            Available for Projects
+        </div>
+    </div>
+</div>
+
+</div>
+            <div class="profile-badge-text">Available for Projects</div>
+          </div>
+        </div>
+      </div>
+      <h3 style="font-family:'Bebas Neue',sans-serif;font-size:1.4rem;color:var(--white);margin-top:3rem;" class="reveal">Core Skills</h3>
+      <div class="skills-grid reveal reveal-delay-1">
+        <div class="skill-tag">Video Editing</div>
+        <div class="skill-tag">Motion Graphics</div>
+        <div class="skill-tag">Color Grading</div>
+        <div class="skill-tag">Graphic Design</div>
+        <div class="skill-tag">Brand Identity</div>
+        <div class="skill-tag">Ad Creatives</div>
+        <div class="skill-tag">Storytelling</div>
+        <div class="skill-tag">Visual Effects</div>
+        <div class="skill-tag">Typography</div>
+      </div>
+      <h3 style="font-family:'Bebas Neue',sans-serif;font-size:1.4rem;color:var(--white);margin-top:2.5rem;" class="reveal">Software Expertise</h3>
+      <div class="software-list reveal reveal-delay-1">
+        <span class="sw-chip">Premiere Pro</span>
+        <span class="sw-chip">After Effects</span>
+        <span class="sw-chip">Higgsfield AI</span>
+        <span class="sw-chip">Photoshop</span>
+        <span class="sw-chip">Illustrator</span>
+        <span class="sw-chip">Figma</span>
+        <span class="sw-chip">Cinema 4D</span>
+        <span class="sw-chip">Runway ML</span>
+        <span class="sw-chip">CapCut</span>
+        <span class="sw-chip">Blender</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PORTFOLIO ── -->
+<section id="portfolio">
+  <div class="section-tag reveal">02 — Portfolio</div>
+  <h2 class="section-heading reveal reveal-delay-1">THE <span class="red">WORK</span><br><span class="dim">SPEAKS.</span></h2>
+  <div class="section-divider reveal reveal-delay-2"></div>
+  <div class="portfolio-tabs reveal reveal-delay-3">
+    <button class="tab-btn active" onclick="switchTab('long-form',this)">Long Form</button>
+    <button class="tab-btn" onclick="switchTab('short-form',this)">Short Form</button>
+  </div>
+
+  <div class="tab-content active" id="long-form">
+    <div class="category-label">YouTube Edits</div>
+    <div class="video-grid">
+      <video autoplay muted loop playsinline></video>
+     <div class="video-card" onclick="window.open('Video/reel (13).mp4')">
+    <div class="video-thumb">
+        <div class="thumb-placeholder">YT</div>
+        <div class="thumb-icon">▶</div>
+    </div>
+
+    <div class="video-info">
+        <div class="video-cat">YouTube</div>
+        <div class="video-title">Brand Documentary — Startup Origin Story</div>
+        <div class="video-meta">
+            <span>28 min</span>
+            <span>4K</span>
+            <span>100K+ Views</span>
+        </div>
+    </div>
+</div>
+      <div class="video-card" onclick="openModal('yt2')">
+        <div class="video-thumb"><div class="thumb-placeholder">YT</div><div class="thumb-icon">▶</div></div>
+        <div class="video-info">
+          <div class="video-cat">YouTube</div>
+          <div class="video-title">Founder Interview Series — Episode 7</div>
+          <div class="video-meta"><span>45 min</span><span>4K</span><span>55K Views</span></div>
+        </div>
+      </div>
+      <div class="video-card" onclick="openModal('yt3')">
+        <div class="video-thumb"><div class="thumb-placeholder">YT</div><div class="thumb-icon">▶</div></div>
+        <div class="video-info">
+          <div class="video-cat">YouTube</div>
+          <div class="video-title">Product Launch Cinematic</div>
+          <div class="video-meta"><span>12 min</span><span>4K</span><span>200K Views</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="category-label">Podcast Edits</div>
+    <div class="video-grid">
+      <div class="video-card">
+        <div class="video-thumb"><div class="thumb-placeholder">POD</div><div class="thumb-icon">▶</div></div>
+        <div class="video-info">
+          <div class="video-cat">Podcast</div>
+          <div class="video-title">The Creator Economy — Ep. 23</div>
+          <div class="video-meta"><span>62 min</span><span>1080p</span></div>
+        </div>
+      </div>
+      <div class="video-card">
+        <div class="video-thumb"><div class="thumb-placeholder">POD</div><div class="thumb-icon">▶</div></div>
+        <div class="video-info">
+          <div class="video-cat">Podcast</div>
+          <div class="video-title">Marketing Unplugged Show</div>
+          <div class="video-meta"><span>48 min</span><span>4K</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="category-label">Documentary</div>
+    <div class="video-grid">
+      <div class="video-card">
+        <div class="video-thumb"><div class="thumb-placeholder">DOC</div><div class="thumb-icon">▶</div></div>
+        <div class="video-info">
+          <div class="video-cat">Documentary</div>
+          <div class="video-title">Kolkata Street Food Chronicles</div>
+          <div class="video-meta"><span>35 min</span><span>4K Cinematic</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tab-content" id="short-form">
+    <div class="category-label">Meta Ads & Reels</div>
+    <div class="reels-grid">
+      <div class="reel-card">
+    <video autoplay muted loop playsinline>
+        <source src="Video/reel (7).mp4" type="video/mp4">
+    </video>
+
+    <div class="reel-num">01</div>
+    <div class="reel-tag">REEL</div>
+</div>
+     <div class="reel-card">
+    <video autoplay muted loop playsinline>
+        <source src="Video/reel (2).mp4" type="video/mp4">
+    </video>
+
+    <div class="reel-num">02</div>
+    <div class="reel-tag">Meta Ad</div>
+</div>
+      <div class="reel-card">
+    <video autoplay muted loop playsinline>
+        <source src="Video/reel (17).mp4" type="video/mp4">
+    </video>
+
+    <div class="reel-num">03</div>
+    <div class="reel-tag">REEL</div>
+</div>
+      <div class="reel-card">
+    <video autoplay muted loop playsinline>
+        <source src="Video/reel (20).mp4" type="video/mp4">
+    </video>
+
+    <div class="reel-num">04</div>
+    <div class="reel-tag">Meta Ad</div>
+</div>
+      <div class="reel-card">
+    <video autoplay muted loop playsinline>
+        <source src="Video/reel (22).mp4" type="video/mp4">
+    </video>
+
+    <div class="reel-num">05</div>
+    <div class="reel-tag">REEL</div>
+</div>
+      <div class="reel-card">
+    <video autoplay muted loop playsinline>
+        <source src="Video/reel (9).mp4" type="video/mp4">
+    </video>
+
+    <div class="reel-num">06</div>
+    <div class="reel-tag">REEL</div>
+</div>
+      <div class="reel-card">
+    <video autoplay muted loop playsinline>
+        <source src="Video/reel (19).mp4" type="video/mp4">
+    </video>
+
+    <div class="reel-num">07</div>
+    <div class="reel-tag">Meta Ad</div>
+</div>
+      <div class="reel-card">
+    <video autoplay muted loop playsinline>
+        <source src="Video/reel (24).mp4" type="video/mp4">
+    </video>
+
+    <div class="reel-num">08</div>
+    <div class="reel-tag">REEL</div>
+</div>
+    </div>
+  </div>
+</section>
+
+<!-- ── GRAPHIC DESIGN ── -->
+<section id="design">
+  <div class="section-tag reveal">03 — Graphic Design</div>
+  <h2 class="section-heading reveal reveal-delay-1">VISUAL <span class="red">DESIGN</span><br><span class="dim">PORTFOLIO.</span></h2>
+  <div class="section-divider reveal reveal-delay-2"></div>
+  <p class="text-muted reveal reveal-delay-3" style="font-size:0.9rem;max-width:520px;margin-bottom:3rem;line-height:1.8;">Branding, ad creatives, social media designs, and more. Explore selected works from Behance and client projects.</p>
+  <div class="masonry reveal">
+    <div class="masonry-item">
+      <div class="design-img" style="height:280px;"><div class="design-img-inner" style="font-size:6rem;">BRAND</div><div class="design-overlay"><div class="design-cat">Branding</div><div class="design-name">Tech Startup Identity System</div><div class="design-year">2024</div></div></div>
+    </div>
+    <div class="masonry-item">
+      <div class="design-img" style="height:200px;"><div class="design-img-inner" style="font-size:4rem;">POST</div><div class="design-overlay"><div class="design-cat">Social Media</div><div class="design-name">Instagram Campaign Series</div><div class="design-year">2024</div></div></div>
+    </div>
+    <div class="masonry-item">
+      <div class="design-img" style="height:350px;"><div class="design-img-inner" style="font-size:5rem;">AD</div><div class="design-overlay"><div class="design-cat">Ad Creative</div><div class="design-name">Meta Performance Creative Pack</div><div class="design-year">2023</div></div></div>
+    </div>
+    <div class="masonry-item">
+      <div class="design-img" style="height:240px;"><div class="design-img-inner" style="font-size:5rem;">THUMB</div><div class="design-overlay"><div class="design-cat">Thumbnail Design</div><div class="design-name">YouTube Thumbnail Optimization</div><div class="design-year">2024</div></div></div>
+    </div>
+    <div class="masonry-item">
+      <div class="design-img" style="height:320px;"><div class="design-img-inner" style="font-size:4rem;">POSTER</div><div class="design-overlay"><div class="design-cat">Poster Design</div><div class="design-name">Event Poster Collection</div><div class="design-year">2023</div></div></div>
+    </div>
+    <div class="masonry-item">
+      <div class="design-img" style="height:220px;"><div class="design-img-inner" style="font-size:5rem;">LOGO</div><div class="design-overlay"><div class="design-cat">Branding</div><div class="design-name">Logo & Visual Identity Suite</div><div class="design-year">2024</div></div></div>
+    </div>
+    <div class="masonry-item">
+      <div class="design-img" style="height:260px;"><div class="design-img-inner" style="font-size:4rem;">REEL</div><div class="design-overlay"><div class="design-cat">Social Media</div><div class="design-name">Reels Template Pack</div><div class="design-year">2023</div></div></div>
+    </div>
+    <div class="masonry-item">
+      <div class="design-img" style="height:300px;"><div class="design-img-inner" style="font-size:4rem;">BRAND</div><div class="design-overlay"><div class="design-cat">Branding</div><div class="design-name">Restaurant Brand Identity</div><div class="design-year">2024</div></div></div>
+    </div>
+  </div>
+  <div style="margin-top:2rem;text-align:center;" class="reveal">
+    <a href="https://www.behance.net" target="_blank">
+      <button class="btn-outline">View Full Behance Portfolio →</button>
+    </a>
+  </div>
+</section>
+
+<!-- ── CASE STUDIES ── -->
+<section id="cases">
+  <div class="section-tag reveal">04 — Case Studies</div>
+  <h2 class="section-heading reveal reveal-delay-1">DEEP<br><span class="red">DIVES</span><br><span class="dim">INTO THE WORK.</span></h2>
+  <div class="section-divider reveal reveal-delay-2"></div>
+  <div class="cases-grid reveal reveal-delay-3">
+    <div class="case-card" onclick="openCaseModal(0)">
+      <div class="case-num">CASE — 001</div>
+      <div class="case-title">D2C Brand Launch Campaign</div>
+      <div class="case-client">E-Commerce Startup</div>
+      <div class="case-metrics">
+        <div class="metric"><div class="metric-num">3.2<span style="font-size:1.2rem;">x</span></div><div class="metric-label">ROAS</div></div>
+        <div class="metric"><div class="metric-num">180<span style="font-size:1.2rem;">%</span></div><div class="metric-label">CTR Lift</div></div>
+        <div class="metric"><div class="metric-num">40<span style="font-size:1.2rem;">%</span></div><div class="metric-label">CAC Drop</div></div>
+      </div>
+      <div class="case-desc">A full-funnel creative strategy for a skincare brand entering a saturated market. We built 24 ad variations across video and static formats.</div>
+      <div class="case-cta">View Case Study →</div>
+    </div>
+    <div class="case-card" onclick="openCaseModal(1)">
+      <div class="case-num">CASE — 002</div>
+      <div class="case-title">Podcast Brand Transformation</div>
+      <div class="case-client">Finance & Business Podcast</div>
+      <div class="case-metrics">
+        <div class="metric"><div class="metric-num">5<span style="font-size:1.2rem;">x</span></div><div class="metric-label">Growth</div></div>
+        <div class="metric"><div class="metric-num">250<span style="font-size:1.2rem;">K</span></div><div class="metric-label">Monthly Views</div></div>
+      </div>
+      <div class="case-desc">Transformed a raw talking-heads podcast into a cinematic, high-retention show with motion graphics, colour grading and branded assets.</div>
+      <div class="case-cta">View Case Study →</div>
+    </div>
+    <div class="case-card" onclick="openCaseModal(2)">
+      <div class="case-num">CASE — 003</div>
+      <div class="case-title">Meta Ads Funnel Creative System</div>
+      <div class="case-client">SaaS Company</div>
+      <div class="case-metrics">
+        <div class="metric"><div class="metric-num">4.8<span style="font-size:1.2rem;">x</span></div><div class="metric-label">ROAS</div></div>
+        <div class="metric"><div class="metric-num">62<span style="font-size:1.2rem;">%</span></div><div class="metric-label">Conversion Lift</div></div>
+      </div>
+      <div class="case-desc">Built a modular creative system producing 50+ ad variants per month with consistent brand voice and performance-optimised storytelling.</div>
+      <div class="case-cta">View Case Study →</div>
+    </div>
+  </div>
+</section>
+
+<!-- CASE MODAL -->
+<div class="modal-overlay" id="case-modal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeCaseModal()">✕</button>
+    <div class="modal-tag" id="modal-tag"></div>
+    <h2 class="modal-title" id="modal-title"></h2>
+    <div class="modal-metrics-row" id="modal-metrics"></div>
+    <div class="modal-body" id="modal-body"></div>
+  </div>
+</div>
+
+<!-- ── RESULTS ── -->
+<section id="results">
+  <div class="section-tag reveal">05 — Client Results</div>
+  <h2 class="section-heading reveal reveal-delay-1">NUMBERS<br>DON'T <span class="red">LIE</span><span class="dim">.</span></h2>
+  <div class="section-divider reveal reveal-delay-2"></div>
+  <div class="results-grid reveal reveal-delay-3">
+    <div class="result-card">
+      <div class="counter" data-target="2000">0<span class="counter-suffix">+</span></div>
+      <div class="result-label">Projects Delivered</div>
+    </div>
+    <div class="result-card">
+      <div class="counter" data-target="400">0<span class="counter-suffix">+</span></div>
+      <div class="result-label">Happy Clients</div>
+    </div>
+    <div class="result-card">
+      <div class="counter" data-target="320">0<span class="counter-suffix">%</span></div>
+      <div class="result-label">Avg. ROAS Improvement</div>
+    </div>
+    <div class="result-card">
+      <div class="counter" data-target="20">0<span class="counter-suffix">M+</span></div>
+      <div class="result-label"> Avg Views Generated</div>
+    </div>
+    <div class="result-card">
+      <div class="counter" data-target="96">0<span class="counter-suffix">%</span></div>
+      <div class="result-label">Client Retention</div>
+    </div>
+    <div class="result-card">
+      <div class="counter" data-target="24">0<span class="counter-suffix">h</span></div>
+      <div class="result-label">Avg. Turnaround</div>
+    </div>
+  </div>
+  <div class="testimonials reveal">
+    <div class="testimonial">
+      <div class="testimonial-text">"Koushik completely transformed our video content strategy. The Meta ads he produced cut our CAC by 40% in the first month. Absolute game changer for our brand."</div>
+      <div class="testimonial-author">
+        <div class="author-avatar">SM</div>
+        <div><div class="author-name">Shreya Mehta</div><div class="author-role">CMO, D2C Brand</div></div>
+      </div>
+    </div>
+    <div class="testimonial">
+      <div class="testimonial-text">"The cinematic quality he brings to our podcast edits is unmatched. Our watch time went up 3x after the rebrand. Professional, fast, and genuinely creative."</div>
+      <div class="testimonial-author">
+        <div class="author-avatar">RK</div>
+        <div><div class="author-name">Rohan Kapoor</div><div class="author-role">Host, Business Podcast</div></div>
+      </div>
+    </div>
+    <div class="testimonial">
+      <div class="testimonial-text">"Working with Koushik felt like having an in-house creative director. He understands brand voice, performance metrics, and storytelling simultaneously."</div>
+      <div class="testimonial-author">
+        <div class="author-avatar">AC</div>
+        <div><div class="author-name">Arjun Chatterjee</div><div class="author-role">Founder, SaaS Startup</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SERVICES ── -->
+<section id="services">
+  <div class="section-tag reveal">06 — Services</div>
+  <h2 class="section-heading reveal reveal-delay-1">WHAT I <span class="red">CREATE</span><br><span class="dim">FOR YOU.</span></h2>
+  <div class="section-divider reveal reveal-delay-2"></div>
+  <div class="services-grid reveal reveal-delay-3">
+    <div class="service-card">
+      <div class="service-num">01</div>
+      <div class="service-icon">🎬</div>
+      <div class="service-name">Video Editing</div>
+      <div class="service-desc">From raw footage to cinematic masterpiece. Long-form, short-form, corporate, personal — every cut is intentional.</div>
+      <ul class="service-features">
+        <li>YouTube & Documentary Editing</li>
+        <li>Podcast Video Production</li>
+        <li>Interview & Corporate Edits</li>
+        <li>Color Grading & Audio Mix</li>
+      </ul>
+    </div>
+    <div class="service-card">
+      <div class="service-num">02</div>
+      <div class="service-icon">⚡</div>
+      <div class="service-name">Motion Graphics</div>
+      <div class="service-desc">Kinetic typography, animated logos, title sequences, and motion systems that bring brands to life.</div>
+      <ul class="service-features">
+        <li>Animated Logo & Intros</li>
+        <li>Kinetic Typography</li>
+        <li>Explainer Animations</li>
+        <li>After Effects VFX</li>
+      </ul>
+    </div>
+    <div class="service-card">
+      <div class="service-num">03</div>
+      <div class="service-icon">🎨</div>
+      <div class="service-name">Graphic Design</div>
+      <div class="service-desc">Visual systems, brand identities, and design assets that communicate with precision and beauty.</div>
+      <ul class="service-features">
+        <li>Brand Identity & Logo Design</li>
+        <li>Social Media Graphics</li>
+        <li>Poster & Print Design</li>
+        <li>YouTube Thumbnail Design</li>
+      </ul>
+    </div>
+    <div class="service-card">
+      <div class="service-num">04</div>
+      <div class="service-icon">📱</div>
+      <div class="service-name">Meta Ad Creatives</div>
+      <div class="service-desc">Performance-engineered creatives built to stop the scroll, hold attention, and drive conversions at scale.</div>
+      <ul class="service-features">
+        <li>Video Ad Production</li>
+        <li>Static & Carousel Ads</li>
+        <li>UGC-Style Creatives</li>
+        <li>A/B Testing Variants</li>
+      </ul>
+    </div>
+    <div class="service-card">
+      <div class="service-num">05</div>
+      <div class="service-icon">🚀</div>
+      <div class="service-name">Funnel Creatives</div>
+      <div class="service-desc">TOFU, MOFU, BOFU creative systems designed to guide prospects through the buyer journey.</div>
+      <ul class="service-features">
+        <li>Awareness Video Ads</li>
+        <li>Retargeting Creatives</li>
+        <li>VSL (Video Sales Letters)</li>
+        <li>Landing Page Videos</li>
+      </ul>
+    </div>
+    <div class="service-card">
+      <div class="service-num">06</div>
+      <div class="service-icon">🏷</div>
+      <div class="service-name">Brand Content</div>
+      <div class="service-desc">End-to-end brand storytelling across all platforms — from strategy to the final pixel.</div>
+      <ul class="service-features">
+        <li>Brand Films & Mini-Docs</li>
+        <li>Social Media Content</li>
+        <li>Reels & Short Content</li>
+        <li>Content Strategy Consulting</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ── PROCESS ── -->
+<section id="process">
+  <div class="section-tag reveal">07 — Process</div>
+  <h2 class="section-heading reveal reveal-delay-1">HOW THE <span class="red">MAGIC</span><br><span class="dim">HAPPENS.</span></h2>
+  <div class="section-divider reveal reveal-delay-2"></div>
+  <div class="process-steps reveal reveal-delay-3">
+    <div class="process-step">
+      <div class="step-marker"><div class="step-num">01</div></div>
+      <div class="step-content">
+        <div class="step-title">Discovery</div>
+        <div class="step-desc">Deep-dive into your brand, audience, goals, and existing assets. We align on vision, tone, and what success looks like before a single frame is touched.</div>
+        <div class="step-tags"><span class="step-tag">Brand Brief</span><span class="step-tag">Audience Research</span><span class="step-tag">Goal Setting</span></div>
+      </div>
+    </div>
+    <div class="process-step">
+      <div class="step-marker"><div class="step-num">02</div></div>
+      <div class="step-content">
+        <div class="step-title">Strategy</div>
+        <div class="step-desc">Build the creative roadmap — script, storyboard, visual references, and the performance framework that will guide every creative decision.</div>
+        <div class="step-tags"><span class="step-tag">Storyboarding</span><span class="step-tag">Script Writing</span><span class="step-tag">Visual References</span></div>
+      </div>
+    </div>
+    <div class="process-step">
+      <div class="step-marker"><div class="step-num">03</div></div>
+      <div class="step-content">
+        <div class="step-title">Editing</div>
+        <div class="step-desc">This is where craft meets technology. Frame-by-frame editing, motion design, colour grading, and sound design — every element gets obsessive attention.</div>
+        <div class="step-tags"><span class="step-tag">Video Edit</span><span class="step-tag">Motion Design</span><span class="step-tag">Color Grade</span><span class="step-tag">Sound Design</span></div>
+      </div>
+    </div>
+    <div class="process-step">
+      <div class="step-marker"><div class="step-num">04</div></div>
+      <div class="step-content">
+        <div class="step-title">Optimization</div>
+        <div class="step-desc">Revisions based on your feedback, A/B variant creation for testing, and platform-specific adjustments to maximise performance across all channels.</div>
+        <div class="step-tags"><span class="step-tag">Feedback Loop</span><span class="step-tag">A/B Variants</span><span class="step-tag">Platform Formats</span></div>
+      </div>
+    </div>
+    <div class="process-step">
+      <div class="step-marker"><div class="step-num">05</div></div>
+      <div class="step-content">
+        <div class="step-title">Delivery</div>
+        <div class="step-desc">Clean delivery in all required formats, full source files, and post-delivery support. Your project, on time, every time — ready to launch.</div>
+        <div class="step-tags"><span class="step-tag">Final Export</span><span class="step-tag">Source Files</span><span class="step-tag">Launch Support</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CONTACT ── -->
+<section id="contact">
+  <div class="section-tag reveal">08 — Contact</div>
+  <h2 class="section-heading reveal reveal-delay-1">LET'S <span class="red">BUILD</span><br><span class="dim">SOMETHING.</span></h2>
+  <div class="section-divider reveal reveal-delay-2"></div>
+  <div class="contact-grid reveal reveal-delay-3">
+    <div>
+      <div class="glass-card" style="margin-bottom:1.5rem;">
+        <div class="contact-info-item">
+          <div class="contact-icon">📧</div>
+          <div><div class="contact-label">Email</div><div class="contact-value">koushiktbp007@gmail.com</div></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-icon">💬</div>
+          <div><div class="contact-label">WhatsApp</div><div class="contact-value">+91 85839 33035</div></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-icon">📍</div>
+          <div><div class="contact-label">Location</div><div class="contact-value">Kolkata, India — Remote Worldwide</div></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-icon">⏱</div>
+          <div><div class="contact-label">Response Time</div><div class="contact-value">Within 24 hours</div></div>
+        </div>
+      </div>
+      <div class="calendly-banner">
+        <div class="cal-text"><strong>Book a Free Discovery Call</strong>30-min strategy session — no commitment</div>
+        <button class="cal-btn">Book Now →</button>
+      </div>
+      <div class="social-links">
+        <div class="social-link" title="Instagram">In</div>
+        <div class="social-link" title="YouTube">YT</div>
+        <div class="social-link" title="LinkedIn">LI</div>
+        <div class="social-link" title="Behance">Be</div>
+        <div class="social-link" title="Twitter/X">X</div>
+      </div>
+    </div>
+    <div class="glass-card">
+      <h3 style="font-family:'Bebas Neue',sans-serif;font-size:1.5rem;margin-bottom:1.5rem;">Send a Project Brief</h3>
+      <div class="form-row">
+        <div class="form-group"><label class="form-label">First Name</label><input class="form-input" type="text" placeholder="Arjun"></div>
+        <div class="form-group"><label class="form-label">Last Name</label><input class="form-input" type="text" placeholder="Sharma"></div>
+      </div>
+      <div class="form-group"><label class="form-label">Email Address</label><input class="form-input" type="email" placeholder="you@company.com"></div>
+      <div class="form-group">
+        <label class="form-label">Service Required</label>
+        <select class="form-select">
+          <option value="">Select a service...</option>
+          <option>Video Editing</option>
+          <option>Motion Graphics</option>
+          <option>Graphic Design</option>
+          <option>Meta Ad Creatives</option>
+          <option>Funnel Creatives</option>
+          <option>Brand Content</option>
+          <option>Full Package</option>
+        </select>
+      </div>
+      <div class="form-group"><label class="form-label">Budget Range</label>
+        <select class="form-select">
+          <option>₹10,000 – ₹30,000</option>
+          <option>₹30,000 – ₹75,000</option>
+          <option>₹75,000 – ₹1,50,000</option>
+          <option>₹1,50,000+</option>
+        </select>
+      </div>
+      <div class="form-group"><label class="form-label">Project Brief</label><textarea class="form-textarea" placeholder="Tell me about your project goals, timeline, and any reference material..."></textarea></div>
+      <button class="btn-primary" style="width:100%;" onclick="handleFormSubmit()">Send Project Brief →</button>
+    </div>
+  </div>
+</section>
+
+<!-- ── BLOG ── -->
+<section id="blog">
+  <div class="section-tag reveal">09 — Resources</div>
+  <h2 class="section-heading reveal reveal-delay-1">INSIGHTS &<br><span class="red">THINKING</span><span class="dim">.</span></h2>
+  <div class="section-divider reveal reveal-delay-2"></div>
+  <div class="blog-grid reveal reveal-delay-3">
+    <div class="blog-card">
+      <div class="blog-header"><div class="blog-num">01 — Editing</div><div class="blog-title">The 3-Second Rule: Why Your Ads Fail in the First Frame</div></div>
+      <div class="blog-body"><div class="blog-excerpt">Most ads lose the viewer before the message even begins. Here's the framework I use to engineer hooks that stop the scroll every single time.</div><div class="blog-meta"><span class="blog-tag">Meta Ads</span><span class="blog-read">5 min read →</span></div></div>
+    </div>
+    <div class="blog-card">
+      <div class="blog-header"><div class="blog-num">02 — Motion</div><div class="blog-title">Motion Design Workflows That Save 10 Hours Per Week</div></div>
+      <div class="blog-body"><div class="blog-excerpt">After 5 years of motion work, here are the After Effects templates, shortcuts, and systems that completely transformed my output speed.</div><div class="blog-meta"><span class="blog-tag">Workflow</span><span class="blog-read">7 min read →</span></div></div>
+    </div>
+    <div class="blog-card">
+      <div class="blog-header"><div class="blog-num">03 — Strategy</div><div class="blog-title">Behind the Scenes: Building a Cinematic Brand Film</div></div>
+      <div class="blog-body"><div class="blog-excerpt">A complete breakdown of how I produced a brand documentary from brief to delivery — script, shoot structure, post-production, and results.</div><div class="blog-meta"><span class="blog-tag">Behind the Scenes</span><span class="blog-read">10 min read →</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">KDG<span>.</span></div>
+  <div class="footer-links">
+    <a href="#hero">Home</a>
+    <a href="#about">About</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <div class="footer-copy">© 2025 Koushik Das Gupta. All rights reserved.</div>
+</footer>
+<script src="js/app.js"></script>
+</body>
+</html>
