@@ -5,7 +5,7 @@ const PORTFOLIO_CONFIG = {
 
   /* Optional: Paste Koushik's Calendly 30-min URL here once created (e.g. 'https://calendly.com/koushikdasgupta/30min').
      When empty, clicking "Book Now" opens the built-in dark Discovery Call Scheduler modal automatically. */
-  CALENDLY_URL: ''
+  CALENDLY_URL: 'https://calendly.com/koushiktbp007/30min'
 };
 
 /* ── PRELOADER ── */
