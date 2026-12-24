@@ -3,9 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Koushik Das Gupta — Creative Editor & Motion Designer</title>
+<title>Koushik Dasgupta — Creative Editor &amp; Motion Designer</title>
 <link rel="stylesheet" href="css/style.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Syne:wght@400;500;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
 </head>
 <body class="grain scanlines">
@@ -34,7 +35,7 @@
 
 <!-- NAV -->
 <nav id="nav">
-  <div class="nav-logo">KDG<span>.</span></div>
+  <a href="#hero" class="nav-logo">KDG<span>.</span></a>
   <div class="nav-links">
     <a href="#about">About</a>
     <a href="#portfolio">Portfolio</a>
@@ -62,11 +63,11 @@
     <span class="outline">DAS</span><br>
     GUPTA
   </h1>
-  <p class="hero-subtitle">Visual Storyteller &nbsp;•&nbsp; Motion Designer &nbsp;•&nbsp; Graphic Designer </p>
+  <p class="hero-subtitle">Visual Storyteller &nbsp;•&nbsp; Motion Designer &nbsp;•&nbsp; Graphic Designer</p>
   <div class="hero-ctas">
     <button class="btn-primary" onclick="document.getElementById('portfolio').scrollIntoView({behavior:'smooth'})">View Work</button>
     <button class="btn-outline" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Contact</button>
-    <button class="btn-ghost" onclick="alert('Resume downloading...')">Download Resume</button>
+    <a class="btn-ghost" href="Resume/Koushik_Dasgupta_Resume.pdf" download>Download Resume</a>
   </div>
   <div class="hero-scroll">
     <div class="scroll-line"></div>
@@ -98,10 +99,10 @@
       <h2 class="section-heading reveal reveal-delay-1">THE MIND<br>BEHIND <span class="red">THE</span><br><span class="dim">FRAME.</span></h2>
       <div class="section-divider reveal reveal-delay-2"></div>
       <p class="about-intro reveal reveal-delay-3">
-        I'm <strong>Koushik Dasgupta</strong>, a multi-disciplinary creative professional specialising in video editing, motion design, and visual storytelling, Graphic Designer. With over 6 years of experience crafting content that converts, I blend cinematic sensibility with data-driven strategy.
+        I'm <strong>Koushik Dasgupta</strong>, a multi-disciplinary creative professional specialising in video editing, motion design, visual storytelling, and graphic design. With over 6 years of experience crafting content that converts, I blend cinematic sensibility with data-driven strategy.
       </p>
       <p class="text-muted reveal reveal-delay-4" style="font-size:0.9rem;line-height:1.8;">
-        From long-form Videos to punchy 30-second Meta ads — I engineer every frame to communicate, captivate, and convert. My work sits at the intersection of art and performance.
+        From long-form videos to punchy 30-second Meta ads — I engineer every frame to communicate, captivate, and convert. My work sits at the intersection of art and performance.
       </p>
       <div class="timeline reveal" style="margin-top:3rem;">
         <div class="tl-item">
@@ -109,14 +110,14 @@
           <div>
             <div class="tl-year">2022 — 2024</div>
             <div class="tl-role">Creative Head</div>
-            <div class="tl-company">Thrivecast Studious</div>
+            <div class="tl-company">Thrivecast Studios</div>
           </div>
         </div>
         <div class="tl-item">
           <div class="tl-dot"></div>
           <div>
             <div class="tl-year">2024 — 2025</div>
-            <div class="tl-role">Senior Video Editor & Graphic Designer</div>
+            <div class="tl-role">Senior Video Editor &amp; Graphic Designer</div>
             <div class="tl-company">Story Bizz Media</div>
           </div>
         </div>
@@ -124,35 +125,25 @@
           <div class="tl-dot"></div>
           <div>
             <div class="tl-year">2025 — 2026</div>
-            <div class="tl-role">Senior Editor & Graphic Designer</div>
+            <div class="tl-role">Senior Editor &amp; Graphic Designer</div>
             <div class="tl-company">NextLadder</div>
           </div>
         </div>
       </div>
     </div>
+
     <div>
       <div class="profile-visual reveal reveal-delay-2">
         <div class="corner-accent corner-tl"></div>
         <div class="corner-accent corner-br"></div>
-
-
-    <div class="profile-frame">
-    <img src="Image/Koushik.jpg"
-         alt="Koushik Dasgupta"
-         class="profile-image">
-
-    <div class="profile-badge">
-        <div class="profile-badge-text">
-            Available for Projects
+        <div class="profile-frame">
+          <img src="Image/Koushik.jpg" alt="Koushik Dasgupta" class="profile-image">
         </div>
-    </div>
-</div>
-
-</div>
-            <div class="profile-badge-text">Available for Projects</div>
-          </div>
+        <div class="profile-badge">
+          <div class="profile-badge-text">Available for Projects</div>
         </div>
       </div>
+
       <h3 style="font-family:'Bebas Neue',sans-serif;font-size:1.4rem;color:var(--white);margin-top:3rem;" class="reveal">Core Skills</h3>
       <div class="skills-grid reveal reveal-delay-1">
         <div class="skill-tag">Video Editing</div>
@@ -165,6 +156,7 @@
         <div class="skill-tag">Visual Effects</div>
         <div class="skill-tag">Typography</div>
       </div>
+
       <h3 style="font-family:'Bebas Neue',sans-serif;font-size:1.4rem;color:var(--white);margin-top:2.5rem;" class="reveal">Software Expertise</h3>
       <div class="software-list reveal reveal-delay-1">
         <span class="sw-chip">Premiere Pro</span>
@@ -188,31 +180,101 @@
   <h2 class="section-heading reveal reveal-delay-1">THE <span class="red">WORK</span><br><span class="dim">SPEAKS.</span></h2>
   <div class="section-divider reveal reveal-delay-2"></div>
   <div class="portfolio-tabs reveal reveal-delay-3">
-    <button class="tab-btn active" onclick="switchTab('long-form',this)">Long Form</button>
-    <button class="tab-btn" onclick="switchTab('short-form',this)">Short Form</button>
+    <button class="tab-btn active" onclick="switchTab('short-form',this)">Short Form</button>
+    <button class="tab-btn" onclick="switchTab('long-form',this)">Long Form</button>
   </div>
 
-  <div class="tab-content active" id="long-form">
+  <!-- SHORT FORM (Default Active since real reels are loaded here) -->
+  <div class="tab-content active" id="short-form">
+    <div class="category-label">Meta Ads &amp; Reels — Hover to Preview, Click for Full Video with Sound</div>
+    <div class="reels-grid">
+      <div class="reel-card" onclick="openVideoModal('Video/reel (7).mp4', 'Reel 01 — Short Form Edit', 'REEL', true)">
+        <video preload="metadata" muted loop playsinline>
+          <source src="Video/reel (7).mp4" type="video/mp4">
+        </video>
+        <div class="reel-play-badge">▶</div>
+        <div class="reel-num">01</div>
+        <div class="reel-tag">REEL</div>
+      </div>
+      <div class="reel-card" onclick="openVideoModal('Video/reel (2).mp4', 'Reel 02 — Meta Ad Creative', 'META AD', true)">
+        <video preload="metadata" muted loop playsinline>
+          <source src="Video/reel (2).mp4" type="video/mp4">
+        </video>
+        <div class="reel-play-badge">▶</div>
+        <div class="reel-num">02</div>
+        <div class="reel-tag">Meta Ad</div>
+      </div>
+      <div class="reel-card" onclick="openVideoModal('Video/reel (17).mp4', 'Reel 03 — Short Form Edit', 'REEL', true)">
+        <video preload="metadata" muted loop playsinline>
+          <source src="Video/reel (17).mp4" type="video/mp4">
+        </video>
+        <div class="reel-play-badge">▶</div>
+        <div class="reel-num">03</div>
+        <div class="reel-tag">REEL</div>
+      </div>
+      <div class="reel-card" onclick="openVideoModal('Video/reel (20).mp4', 'Reel 04 — Meta Ad Creative', 'META AD', true)">
+        <video preload="metadata" muted loop playsinline>
+          <source src="Video/reel (20).mp4" type="video/mp4">
+        </video>
+        <div class="reel-play-badge">▶</div>
+        <div class="reel-num">04</div>
+        <div class="reel-tag">Meta Ad</div>
+      </div>
+      <div class="reel-card" onclick="openVideoModal('Video/reel (22).mp4', 'Reel 05 — Short Form Edit', 'REEL', true)">
+        <video preload="metadata" muted loop playsinline>
+          <source src="Video/reel (22).mp4" type="video/mp4">
+        </video>
+        <div class="reel-play-badge">▶</div>
+        <div class="reel-num">05</div>
+        <div class="reel-tag">REEL</div>
+      </div>
+      <div class="reel-card" onclick="openVideoModal('Video/reel (9).mp4', 'Reel 06 — Short Form Edit', 'REEL', true)">
+        <video preload="metadata" muted loop playsinline>
+          <source src="Video/reel (9).mp4" type="video/mp4">
+        </video>
+        <div class="reel-play-badge">▶</div>
+        <div class="reel-num">06</div>
+        <div class="reel-tag">REEL</div>
+      </div>
+      <div class="reel-card" onclick="openVideoModal('Video/reel (19).mp4', 'Reel 07 — Meta Ad Creative', 'META AD', true)">
+        <video preload="metadata" muted loop playsinline>
+          <source src="Video/reel (19).mp4" type="video/mp4">
+        </video>
+        <div class="reel-play-badge">▶</div>
+        <div class="reel-num">07</div>
+        <div class="reel-tag">Meta Ad</div>
+      </div>
+      <div class="reel-card" onclick="openVideoModal('Video/reel (24).mp4', 'Reel 08 — Short Form Edit', 'REEL', true)">
+        <video preload="metadata" muted loop playsinline>
+          <source src="Video/reel (24).mp4" type="video/mp4">
+        </video>
+        <div class="reel-play-badge">▶</div>
+        <div class="reel-num">08</div>
+        <div class="reel-tag">REEL</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LONG FORM -->
+  <div class="tab-content" id="long-form">
     <div class="category-label">YouTube Edits</div>
     <div class="video-grid">
-      <video autoplay muted loop playsinline></video>
-     <div class="video-card" onclick="window.open('Video/reel (13).mp4')">
-    <div class="video-thumb">
-        <div class="thumb-placeholder">YT</div>
-        <div class="thumb-icon">▶</div>
-    </div>
-
-    <div class="video-info">
-        <div class="video-cat">YouTube</div>
-        <div class="video-title">Brand Documentary — Startup Origin Story</div>
-        <div class="video-meta">
+      <div class="video-card" onclick="openVideoModal('Video/reel (13).mp4', 'Brand Documentary — Startup Origin Story', 'YouTube • 28 min • 4K • 100K+ Views', false)">
+        <div class="video-thumb">
+          <div class="thumb-placeholder">YT</div>
+          <div class="thumb-icon">▶</div>
+        </div>
+        <div class="video-info">
+          <div class="video-cat">YouTube</div>
+          <div class="video-title">Brand Documentary — Startup Origin Story</div>
+          <div class="video-meta">
             <span>28 min</span>
             <span>4K</span>
             <span>100K+ Views</span>
+          </div>
         </div>
-    </div>
-</div>
-      <div class="video-card" onclick="openModal('yt2')">
+      </div>
+      <div class="video-card" onclick="openVideoModal('', 'Founder Interview Series — Episode 7', 'YouTube • 45 min • 4K • 55K Views', false)">
         <div class="video-thumb"><div class="thumb-placeholder">YT</div><div class="thumb-icon">▶</div></div>
         <div class="video-info">
           <div class="video-cat">YouTube</div>
@@ -220,7 +282,7 @@
           <div class="video-meta"><span>45 min</span><span>4K</span><span>55K Views</span></div>
         </div>
       </div>
-      <div class="video-card" onclick="openModal('yt3')">
+      <div class="video-card" onclick="openVideoModal('', 'Product Launch Cinematic', 'YouTube • 12 min • 4K • 200K Views', false)">
         <div class="video-thumb"><div class="thumb-placeholder">YT</div><div class="thumb-icon">▶</div></div>
         <div class="video-info">
           <div class="video-cat">YouTube</div>
@@ -229,9 +291,10 @@
         </div>
       </div>
     </div>
+
     <div class="category-label">Podcast Edits</div>
     <div class="video-grid">
-      <div class="video-card">
+      <div class="video-card" onclick="openVideoModal('', 'The Creator Economy — Ep. 23', 'Podcast • 62 min • 1080p', false)">
         <div class="video-thumb"><div class="thumb-placeholder">POD</div><div class="thumb-icon">▶</div></div>
         <div class="video-info">
           <div class="video-cat">Podcast</div>
@@ -239,7 +302,7 @@
           <div class="video-meta"><span>62 min</span><span>1080p</span></div>
         </div>
       </div>
-      <div class="video-card">
+      <div class="video-card" onclick="openVideoModal('', 'Marketing Unplugged Show', 'Podcast • 48 min • 4K', false)">
         <div class="video-thumb"><div class="thumb-placeholder">POD</div><div class="thumb-icon">▶</div></div>
         <div class="video-info">
           <div class="video-cat">Podcast</div>
@@ -248,9 +311,10 @@
         </div>
       </div>
     </div>
+
     <div class="category-label">Documentary</div>
     <div class="video-grid">
-      <div class="video-card">
+      <div class="video-card" onclick="openVideoModal('', 'Kolkata Street Food Chronicles', 'Documentary • 35 min • 4K Cinematic', false)">
         <div class="video-thumb"><div class="thumb-placeholder">DOC</div><div class="thumb-icon">▶</div></div>
         <div class="video-info">
           <div class="video-cat">Documentary</div>
@@ -258,76 +322,6 @@
           <div class="video-meta"><span>35 min</span><span>4K Cinematic</span></div>
         </div>
       </div>
-    </div>
-  </div>
-
-  <div class="tab-content" id="short-form">
-    <div class="category-label">Meta Ads & Reels</div>
-    <div class="reels-grid">
-      <div class="reel-card">
-    <video autoplay muted loop playsinline>
-        <source src="Video/reel (7).mp4" type="video/mp4">
-    </video>
-
-    <div class="reel-num">01</div>
-    <div class="reel-tag">REEL</div>
-</div>
-     <div class="reel-card">
-    <video autoplay muted loop playsinline>
-        <source src="Video/reel (2).mp4" type="video/mp4">
-    </video>
-
-    <div class="reel-num">02</div>
-    <div class="reel-tag">Meta Ad</div>
-</div>
-      <div class="reel-card">
-    <video autoplay muted loop playsinline>
-        <source src="Video/reel (17).mp4" type="video/mp4">
-    </video>
-
-    <div class="reel-num">03</div>
-    <div class="reel-tag">REEL</div>
-</div>
-      <div class="reel-card">
-    <video autoplay muted loop playsinline>
-        <source src="Video/reel (20).mp4" type="video/mp4">
-    </video>
-
-    <div class="reel-num">04</div>
-    <div class="reel-tag">Meta Ad</div>
-</div>
-      <div class="reel-card">
-    <video autoplay muted loop playsinline>
-        <source src="Video/reel (22).mp4" type="video/mp4">
-    </video>
-
-    <div class="reel-num">05</div>
-    <div class="reel-tag">REEL</div>
-</div>
-      <div class="reel-card">
-    <video autoplay muted loop playsinline>
-        <source src="Video/reel (9).mp4" type="video/mp4">
-    </video>
-
-    <div class="reel-num">06</div>
-    <div class="reel-tag">REEL</div>
-</div>
-      <div class="reel-card">
-    <video autoplay muted loop playsinline>
-        <source src="Video/reel (19).mp4" type="video/mp4">
-    </video>
-
-    <div class="reel-num">07</div>
-    <div class="reel-tag">Meta Ad</div>
-</div>
-      <div class="reel-card">
-    <video autoplay muted loop playsinline>
-        <source src="Video/reel (24).mp4" type="video/mp4">
-    </video>
-
-    <div class="reel-num">08</div>
-    <div class="reel-tag">REEL</div>
-</div>
     </div>
   </div>
 </section>
@@ -355,7 +349,7 @@
       <div class="design-img" style="height:320px;"><div class="design-img-inner" style="font-size:4rem;">POSTER</div><div class="design-overlay"><div class="design-cat">Poster Design</div><div class="design-name">Event Poster Collection</div><div class="design-year">2023</div></div></div>
     </div>
     <div class="masonry-item">
-      <div class="design-img" style="height:220px;"><div class="design-img-inner" style="font-size:5rem;">LOGO</div><div class="design-overlay"><div class="design-cat">Branding</div><div class="design-name">Logo & Visual Identity Suite</div><div class="design-year">2024</div></div></div>
+      <div class="design-img" style="height:220px;"><div class="design-img-inner" style="font-size:5rem;">LOGO</div><div class="design-overlay"><div class="design-cat">Branding</div><div class="design-name">Logo &amp; Visual Identity Suite</div><div class="design-year">2024</div></div></div>
     </div>
     <div class="masonry-item">
       <div class="design-img" style="height:260px;"><div class="design-img-inner" style="font-size:4rem;">REEL</div><div class="design-overlay"><div class="design-cat">Social Media</div><div class="design-name">Reels Template Pack</div><div class="design-year">2023</div></div></div>
@@ -365,8 +359,8 @@
     </div>
   </div>
   <div style="margin-top:2rem;text-align:center;" class="reveal">
-    <a href="https://www.behance.net" target="_blank">
-      <button class="btn-outline">View Full Behance Portfolio →</button>
+    <a href="https://www.behance.net" target="_blank" rel="noopener noreferrer" class="btn-outline" style="display:inline-block;">
+      View Full Behance Portfolio →
     </a>
   </div>
 </section>
@@ -392,7 +386,7 @@
     <div class="case-card" onclick="openCaseModal(1)">
       <div class="case-num">CASE — 002</div>
       <div class="case-title">Podcast Brand Transformation</div>
-      <div class="case-client">Finance & Business Podcast</div>
+      <div class="case-client">Finance &amp; Business Podcast</div>
       <div class="case-metrics">
         <div class="metric"><div class="metric-num">5<span style="font-size:1.2rem;">x</span></div><div class="metric-label">Growth</div></div>
         <div class="metric"><div class="metric-num">250<span style="font-size:1.2rem;">K</span></div><div class="metric-label">Monthly Views</div></div>
@@ -414,14 +408,30 @@
   </div>
 </section>
 
-<!-- CASE MODAL -->
+<!-- CASE / BLOG MODAL -->
 <div class="modal-overlay" id="case-modal">
   <div class="modal">
-    <button class="modal-close" onclick="closeCaseModal()">✕</button>
+    <button class="modal-close" onclick="closeCaseModal()" aria-label="Close modal">✕</button>
     <div class="modal-tag" id="modal-tag"></div>
     <h2 class="modal-title" id="modal-title"></h2>
     <div class="modal-metrics-row" id="modal-metrics"></div>
     <div class="modal-body" id="modal-body"></div>
+  </div>
+</div>
+
+<!-- VIDEO LIGHTBOX MODAL -->
+<div class="modal-overlay" id="video-modal">
+  <div class="modal video-modal-box" id="video-modal-box">
+    <button class="modal-close" onclick="closeVideoModal()" aria-label="Close video">✕</button>
+    <div class="modal-tag" id="video-modal-meta"></div>
+    <h3 class="video-modal-title" id="video-modal-title"></h3>
+    <div class="video-player-wrap" id="video-player-wrap">
+      <video id="modal-video-el" controls playsinline></video>
+      <div class="video-placeholder-msg" id="video-placeholder-msg">
+        <p>Full video showcase available on request.</p>
+        <a href="https://wa.me/918583933035?text=Hi%20Koushik%2C%20I%27d%20love%20to%20see%20more%20long-form%20work%20samples." target="_blank" rel="noopener noreferrer" class="btn-primary" style="display:inline-block;margin-top:1rem;">Request Full Reel on WhatsApp →</a>
+      </div>
+    </div>
   </div>
 </div>
 
@@ -445,7 +455,7 @@
     </div>
     <div class="result-card">
       <div class="counter" data-target="20">0<span class="counter-suffix">M+</span></div>
-      <div class="result-label"> Avg Views Generated</div>
+      <div class="result-label">Avg Views Generated</div>
     </div>
     <div class="result-card">
       <div class="counter" data-target="96">0<span class="counter-suffix">%</span></div>
@@ -493,10 +503,10 @@
       <div class="service-name">Video Editing</div>
       <div class="service-desc">From raw footage to cinematic masterpiece. Long-form, short-form, corporate, personal — every cut is intentional.</div>
       <ul class="service-features">
-        <li>YouTube & Documentary Editing</li>
+        <li>YouTube &amp; Documentary Editing</li>
         <li>Podcast Video Production</li>
-        <li>Interview & Corporate Edits</li>
-        <li>Color Grading & Audio Mix</li>
+        <li>Interview &amp; Corporate Edits</li>
+        <li>Color Grading &amp; Audio Mix</li>
       </ul>
     </div>
     <div class="service-card">
@@ -505,7 +515,7 @@
       <div class="service-name">Motion Graphics</div>
       <div class="service-desc">Kinetic typography, animated logos, title sequences, and motion systems that bring brands to life.</div>
       <ul class="service-features">
-        <li>Animated Logo & Intros</li>
+        <li>Animated Logo &amp; Intros</li>
         <li>Kinetic Typography</li>
         <li>Explainer Animations</li>
         <li>After Effects VFX</li>
@@ -517,9 +527,9 @@
       <div class="service-name">Graphic Design</div>
       <div class="service-desc">Visual systems, brand identities, and design assets that communicate with precision and beauty.</div>
       <ul class="service-features">
-        <li>Brand Identity & Logo Design</li>
+        <li>Brand Identity &amp; Logo Design</li>
         <li>Social Media Graphics</li>
-        <li>Poster & Print Design</li>
+        <li>Poster &amp; Print Design</li>
         <li>YouTube Thumbnail Design</li>
       </ul>
     </div>
@@ -530,7 +540,7 @@
       <div class="service-desc">Performance-engineered creatives built to stop the scroll, hold attention, and drive conversions at scale.</div>
       <ul class="service-features">
         <li>Video Ad Production</li>
-        <li>Static & Carousel Ads</li>
+        <li>Static &amp; Carousel Ads</li>
         <li>UGC-Style Creatives</li>
         <li>A/B Testing Variants</li>
       </ul>
@@ -553,9 +563,9 @@
       <div class="service-name">Brand Content</div>
       <div class="service-desc">End-to-end brand storytelling across all platforms — from strategy to the final pixel.</div>
       <ul class="service-features">
-        <li>Brand Films & Mini-Docs</li>
+        <li>Brand Films &amp; Mini-Docs</li>
         <li>Social Media Content</li>
-        <li>Reels & Short Content</li>
+        <li>Reels &amp; Short Content</li>
         <li>Content Strategy Consulting</li>
       </ul>
     </div>
@@ -619,14 +629,14 @@
   <div class="contact-grid reveal reveal-delay-3">
     <div>
       <div class="glass-card" style="margin-bottom:1.5rem;">
-        <div class="contact-info-item">
+        <a class="contact-info-item" href="mailto:koushiktbp007@gmail.com">
           <div class="contact-icon">📧</div>
           <div><div class="contact-label">Email</div><div class="contact-value">koushiktbp007@gmail.com</div></div>
-        </div>
-        <div class="contact-info-item">
+        </a>
+        <a class="contact-info-item" href="https://wa.me/918583933035" target="_blank" rel="noopener noreferrer">
           <div class="contact-icon">💬</div>
           <div><div class="contact-label">WhatsApp</div><div class="contact-value">+91 85839 33035</div></div>
-        </div>
+        </a>
         <div class="contact-info-item">
           <div class="contact-icon">📍</div>
           <div><div class="contact-label">Location</div><div class="contact-value">Kolkata, India — Remote Worldwide</div></div>
@@ -638,26 +648,27 @@
       </div>
       <div class="calendly-banner">
         <div class="cal-text"><strong>Book a Free Discovery Call</strong>30-min strategy session — no commitment</div>
-        <button class="cal-btn">Book Now →</button>
+        <a class="cal-btn" href="https://wa.me/918583933035?text=Hi%20Koushik%2C%20I%27d%20like%20to%20book%20a%20free%2030-minute%20discovery%20call." target="_blank" rel="noopener noreferrer">Book Now →</a>
       </div>
+      <!-- Replace the href values below with Koushik's exact social profile URLs -->
       <div class="social-links">
-        <div class="social-link" title="Instagram">In</div>
-        <div class="social-link" title="YouTube">YT</div>
-        <div class="social-link" title="LinkedIn">LI</div>
-        <div class="social-link" title="Behance">Be</div>
-        <div class="social-link" title="Twitter/X">X</div>
+        <a class="social-link" href="https://instagram.com" target="_blank" rel="noopener noreferrer" title="Instagram" aria-label="Instagram">In</a>
+        <a class="social-link" href="https://youtube.com" target="_blank" rel="noopener noreferrer" title="YouTube" aria-label="YouTube">YT</a>
+        <a class="social-link" href="https://linkedin.com" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn">LI</a>
+        <a class="social-link" href="https://behance.net" target="_blank" rel="noopener noreferrer" title="Behance" aria-label="Behance">Be</a>
+        <a class="social-link" href="https://x.com" target="_blank" rel="noopener noreferrer" title="Twitter/X" aria-label="Twitter/X">X</a>
       </div>
     </div>
-    <div class="glass-card">
+    <form class="glass-card" id="contact-form" onsubmit="handleFormSubmit(event)">
       <h3 style="font-family:'Bebas Neue',sans-serif;font-size:1.5rem;margin-bottom:1.5rem;">Send a Project Brief</h3>
       <div class="form-row">
-        <div class="form-group"><label class="form-label">First Name</label><input class="form-input" type="text" placeholder="Arjun"></div>
-        <div class="form-group"><label class="form-label">Last Name</label><input class="form-input" type="text" placeholder="Sharma"></div>
+        <div class="form-group"><label class="form-label" for="first-name">First Name</label><input class="form-input" id="first-name" type="text" placeholder="Arjun" required></div>
+        <div class="form-group"><label class="form-label" for="last-name">Last Name</label><input class="form-input" id="last-name" type="text" placeholder="Sharma"></div>
       </div>
-      <div class="form-group"><label class="form-label">Email Address</label><input class="form-input" type="email" placeholder="you@company.com"></div>
+      <div class="form-group"><label class="form-label" for="email">Email Address</label><input class="form-input" id="email" type="email" placeholder="you@company.com" required></div>
       <div class="form-group">
-        <label class="form-label">Service Required</label>
-        <select class="form-select">
+        <label class="form-label" for="service">Service Required</label>
+        <select class="form-select" id="service" required>
           <option value="">Select a service...</option>
           <option>Video Editing</option>
           <option>Motion Graphics</option>
@@ -668,35 +679,36 @@
           <option>Full Package</option>
         </select>
       </div>
-      <div class="form-group"><label class="form-label">Budget Range</label>
-        <select class="form-select">
+      <div class="form-group"><label class="form-label" for="budget">Budget Range</label>
+        <select class="form-select" id="budget">
           <option>₹10,000 – ₹30,000</option>
           <option>₹30,000 – ₹75,000</option>
           <option>₹75,000 – ₹1,50,000</option>
           <option>₹1,50,000+</option>
         </select>
       </div>
-      <div class="form-group"><label class="form-label">Project Brief</label><textarea class="form-textarea" placeholder="Tell me about your project goals, timeline, and any reference material..."></textarea></div>
-      <button class="btn-primary" style="width:100%;" onclick="handleFormSubmit()">Send Project Brief →</button>
-    </div>
+      <div class="form-group"><label class="form-label" for="brief">Project Brief</label><textarea class="form-textarea" id="brief" placeholder="Tell me about your project goals, timeline, and any reference material..." required></textarea></div>
+      <button class="btn-primary" type="submit" style="width:100%;">Send via WhatsApp →</button>
+      <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+    </form>
   </div>
 </section>
 
 <!-- ── BLOG ── -->
 <section id="blog">
   <div class="section-tag reveal">09 — Resources</div>
-  <h2 class="section-heading reveal reveal-delay-1">INSIGHTS &<br><span class="red">THINKING</span><span class="dim">.</span></h2>
+  <h2 class="section-heading reveal reveal-delay-1">INSIGHTS &amp;<br><span class="red">THINKING</span><span class="dim">.</span></h2>
   <div class="section-divider reveal reveal-delay-2"></div>
   <div class="blog-grid reveal reveal-delay-3">
-    <div class="blog-card">
+    <div class="blog-card" onclick="openBlogModal(0)">
       <div class="blog-header"><div class="blog-num">01 — Editing</div><div class="blog-title">The 3-Second Rule: Why Your Ads Fail in the First Frame</div></div>
       <div class="blog-body"><div class="blog-excerpt">Most ads lose the viewer before the message even begins. Here's the framework I use to engineer hooks that stop the scroll every single time.</div><div class="blog-meta"><span class="blog-tag">Meta Ads</span><span class="blog-read">5 min read →</span></div></div>
     </div>
-    <div class="blog-card">
+    <div class="blog-card" onclick="openBlogModal(1)">
       <div class="blog-header"><div class="blog-num">02 — Motion</div><div class="blog-title">Motion Design Workflows That Save 10 Hours Per Week</div></div>
-      <div class="blog-body"><div class="blog-excerpt">After 5 years of motion work, here are the After Effects templates, shortcuts, and systems that completely transformed my output speed.</div><div class="blog-meta"><span class="blog-tag">Workflow</span><span class="blog-read">7 min read →</span></div></div>
+      <div class="blog-body"><div class="blog-excerpt">After 6 years of motion work, here are the After Effects templates, shortcuts, and systems that completely transformed my output speed.</div><div class="blog-meta"><span class="blog-tag">Workflow</span><span class="blog-read">7 min read →</span></div></div>
     </div>
-    <div class="blog-card">
+    <div class="blog-card" onclick="openBlogModal(2)">
       <div class="blog-header"><div class="blog-num">03 — Strategy</div><div class="blog-title">Behind the Scenes: Building a Cinematic Brand Film</div></div>
       <div class="blog-body"><div class="blog-excerpt">A complete breakdown of how I produced a brand documentary from brief to delivery — script, shoot structure, post-production, and results.</div><div class="blog-meta"><span class="blog-tag">Behind the Scenes</span><span class="blog-read">10 min read →</span></div></div>
     </div>
@@ -713,7 +725,7 @@
     <a href="#services">Services</a>
     <a href="#contact">Contact</a>
   </div>
-  <div class="footer-copy">© 2025 Koushik Das Gupta. All rights reserved.</div>
+  <div class="footer-copy">© 2026 Koushik Dasgupta. All rights reserved.</div>
 </footer>
 <script src="js/app.js"></script>
 </body>
