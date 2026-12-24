@@ -113,13 +113,12 @@ function switchTab(id,btn){
   const target=document.getElementById(id);
   if(target)target.classList.add('active');
   if(btn)btn.classList.add('active');
-  /* Pause any reel videos when leaving short-form tab */
   if(id!=='short-form'){
     document.querySelectorAll('.reel-card video').forEach(v=>v.pause());
   }
 }
 
-/* ── SMART REEL PREVIEW PLAYBACK (Prevents 1.5GB simultaneous download) ── */
+/* ── SMART REEL PREVIEW PLAYBACK ── */
 document.querySelectorAll('.reel-card').forEach(card=>{
   const video=card.querySelector('video');
   if(!video)return;
@@ -133,16 +132,21 @@ document.querySelectorAll('.reel-card').forEach(card=>{
   }
 });
 
-/* ── VIDEO LIGHTBOX MODAL ── */
+/* ── VIDEO LIGHTBOX MODAL (Local MP4 & YouTube) ── */
 function openVideoModal(src,title,meta,isVertical){
   const overlay=document.getElementById('video-modal');
   const box=document.getElementById('video-modal-box');
   const videoEl=document.getElementById('modal-video-el');
+  const ytWrap=document.getElementById('yt-embed-wrap');
+  const ytIframe=document.getElementById('modal-yt-iframe');
   const placeholder=document.getElementById('video-placeholder-msg');
 
   document.getElementById('video-modal-title').textContent=title||'Project Preview';
   document.getElementById('video-modal-meta').textContent=meta||'PORTFOLIO';
   box.classList.toggle('is-vertical',Boolean(isVertical));
+
+  ytIframe.src='';
+  ytWrap.style.display='none';
 
   if(src){
     videoEl.style.display='block';
@@ -162,12 +166,43 @@ function openVideoModal(src,title,meta,isVertical){
   document.body.style.overflow='hidden';
 }
 
+function openYouTubeModal(videoId,title,meta,startSec){
+  const overlay=document.getElementById('video-modal');
+  const box=document.getElementById('video-modal-box');
+  const videoEl=document.getElementById('modal-video-el');
+  const ytWrap=document.getElementById('yt-embed-wrap');
+  const ytIframe=document.getElementById('modal-yt-iframe');
+  const placeholder=document.getElementById('video-placeholder-msg');
+
+  document.getElementById('video-modal-title').textContent=title||'YouTube Showcase';
+  document.getElementById('video-modal-meta').textContent=meta||'YOUTUBE';
+  box.classList.remove('is-vertical');
+
+  videoEl.pause();
+  videoEl.removeAttribute('src');
+  videoEl.style.display='none';
+  placeholder.style.display='none';
+
+  const startParam=startSec?`&start=${startSec}`:'';
+  ytIframe.src=`https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0${startParam}`;
+  ytWrap.style.display='block';
+
+  overlay.classList.add('open');
+  document.body.style.overflow='hidden';
+}
+
 function closeVideoModal(){
   const overlay=document.getElementById('video-modal');
   const videoEl=document.getElementById('modal-video-el');
+  const ytWrap=document.getElementById('yt-embed-wrap');
+  const ytIframe=document.getElementById('modal-yt-iframe');
+
   videoEl.pause();
   videoEl.removeAttribute('src');
   videoEl.load();
+  ytIframe.src='';
+  ytWrap.style.display='none';
+
   overlay.classList.remove('open');
   document.body.style.overflow='';
 }

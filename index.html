@@ -184,7 +184,7 @@
     <button class="tab-btn" onclick="switchTab('long-form',this)">Long Form</button>
   </div>
 
-  <!-- SHORT FORM (Default Active since real reels are loaded here) -->
+  <!-- SHORT FORM -->
   <div class="tab-content active" id="short-form">
     <div class="category-label">Meta Ads &amp; Reels — Hover to Preview, Click for Full Video with Sound</div>
     <div class="reels-grid">
@@ -255,111 +255,163 @@
     </div>
   </div>
 
-  <!-- LONG FORM -->
+  <!-- LONG FORM (Top 5 Real YouTube Works from Koushik's Linktree + Local Showcase) -->
   <div class="tab-content" id="long-form">
-    <div class="category-label">YouTube Edits</div>
+    <div class="category-label">Featured Showreel &amp; YouTube Edits</div>
     <div class="video-grid">
-      <div class="video-card" onclick="openVideoModal('Video/reel (13).mp4', 'Brand Documentary — Startup Origin Story', 'YouTube • 28 min • 4K • 100K+ Views', false)">
+      <div class="video-card" onclick="openYouTubeModal('mVZwpTc_-oE', 'Official Editing &amp; Motion Showreel', 'SHOWREEL • MOTION &amp; VFX')">
         <div class="video-thumb">
-          <div class="thumb-placeholder">YT</div>
+          <img class="thumb-img" src="https://img.youtube.com/vi/mVZwpTc_-oE/hqdefault.jpg" alt="Official Editing &amp; Motion Showreel" loading="lazy">
           <div class="thumb-icon">▶</div>
         </div>
         <div class="video-info">
-          <div class="video-cat">YouTube</div>
-          <div class="video-title">Brand Documentary — Startup Origin Story</div>
+          <div class="video-cat">Showreel</div>
+          <div class="video-title">Official Editing &amp; Motion Showreel</div>
           <div class="video-meta">
-            <span>28 min</span>
-            <span>4K</span>
-            <span>100K+ Views</span>
+            <span>YouTube</span>
+            <span>Motion &amp; VFX</span>
           </div>
         </div>
       </div>
-      <div class="video-card" onclick="openVideoModal('', 'Founder Interview Series — Episode 7', 'YouTube • 45 min • 4K • 55K Views', false)">
-        <div class="video-thumb"><div class="thumb-placeholder">YT</div><div class="thumb-icon">▶</div></div>
+
+      <div class="video-card" onclick="openYouTubeModal('lLUkx76wqac', 'Iman Gadzhi Style Documentary Edit', 'YOUTUBE • HIGH-RETENTION STYLE')">
+        <div class="video-thumb">
+          <img class="thumb-img" src="https://img.youtube.com/vi/lLUkx76wqac/hqdefault.jpg" alt="Iman Gadzhi Style Documentary Edit" loading="lazy">
+          <div class="thumb-icon">▶</div>
+        </div>
         <div class="video-info">
-          <div class="video-cat">YouTube</div>
-          <div class="video-title">Founder Interview Series — Episode 7</div>
-          <div class="video-meta"><span>45 min</span><span>4K</span><span>55K Views</span></div>
+          <div class="video-cat">YouTube Edit</div>
+          <div class="video-title">Iman Gadzhi Style Documentary Edit</div>
+          <div class="video-meta">
+            <span>YouTube</span>
+            <span>High-Retention</span>
+          </div>
         </div>
       </div>
-      <div class="video-card" onclick="openVideoModal('', 'Product Launch Cinematic', 'YouTube • 12 min • 4K • 200K Views', false)">
-        <div class="video-thumb"><div class="thumb-placeholder">YT</div><div class="thumb-icon">▶</div></div>
+
+      <div class="video-card" onclick="openYouTubeModal('5cfaXgojhV4', 'Faceless YouTube Storytelling Edit', 'YOUTUBE • FACELESS &amp; MOTION')">
+        <div class="video-thumb">
+          <img class="thumb-img" src="https://img.youtube.com/vi/5cfaXgojhV4/hqdefault.jpg" alt="Faceless YouTube Storytelling Edit" loading="lazy">
+          <div class="thumb-icon">▶</div>
+        </div>
         <div class="video-info">
-          <div class="video-cat">YouTube</div>
-          <div class="video-title">Product Launch Cinematic</div>
-          <div class="video-meta"><span>12 min</span><span>4K</span><span>200K Views</span></div>
+          <div class="video-cat">Faceless Video</div>
+          <div class="video-title">Faceless YouTube Storytelling Edit</div>
+          <div class="video-meta">
+            <span>YouTube</span>
+            <span>Motion Graphics</span>
+          </div>
         </div>
       </div>
     </div>
 
-    <div class="category-label">Podcast Edits</div>
+    <div class="category-label">Gaming, Creator &amp; Brand Edits</div>
     <div class="video-grid">
-      <div class="video-card" onclick="openVideoModal('', 'The Creator Economy — Ep. 23', 'Podcast • 62 min • 1080p', false)">
-        <div class="video-thumb"><div class="thumb-placeholder">POD</div><div class="thumb-icon">▶</div></div>
+      <div class="video-card" onclick="openYouTubeModal('sj5hRII0FSY', 'NFT × Gaming High-Energy Edit', 'GAMING &amp; VFX • MOTION EDIT')">
+        <div class="video-thumb">
+          <img class="thumb-img" src="https://img.youtube.com/vi/sj5hRII0FSY/hqdefault.jpg" alt="NFT x Gaming High-Energy Edit" loading="lazy">
+          <div class="thumb-icon">▶</div>
+        </div>
         <div class="video-info">
-          <div class="video-cat">Podcast</div>
-          <div class="video-title">The Creator Economy — Ep. 23</div>
-          <div class="video-meta"><span>62 min</span><span>1080p</span></div>
+          <div class="video-cat">NFT × Gaming</div>
+          <div class="video-title">NFT × Gaming High-Energy Edit</div>
+          <div class="video-meta">
+            <span>YouTube</span>
+            <span>GFX &amp; VFX</span>
+          </div>
         </div>
       </div>
-      <div class="video-card" onclick="openVideoModal('', 'Marketing Unplugged Show', 'Podcast • 48 min • 4K', false)">
-        <div class="video-thumb"><div class="thumb-placeholder">POD</div><div class="thumb-icon">▶</div></div>
-        <div class="video-info">
-          <div class="video-cat">Podcast</div>
-          <div class="video-title">Marketing Unplugged Show</div>
-          <div class="video-meta"><span>48 min</span><span>4K</span></div>
-        </div>
-      </div>
-    </div>
 
-    <div class="category-label">Documentary</div>
-    <div class="video-grid">
-      <div class="video-card" onclick="openVideoModal('', 'Kolkata Street Food Chronicles', 'Documentary • 35 min • 4K Cinematic', false)">
-        <div class="video-thumb"><div class="thumb-placeholder">DOC</div><div class="thumb-icon">▶</div></div>
+      <div class="video-card" onclick="openYouTubeModal('7gX_SEUtg4M', 'Indian Creator Long-Form Edit (Hindi)', 'YOUTUBE • HINDI CREATOR EDIT', 53)">
+        <div class="video-thumb">
+          <img class="thumb-img" src="https://img.youtube.com/vi/7gX_SEUtg4M/hqdefault.jpg" alt="Indian Creator Long-Form Edit (Hindi)" loading="lazy">
+          <div class="thumb-icon">▶</div>
+        </div>
         <div class="video-info">
-          <div class="video-cat">Documentary</div>
-          <div class="video-title">Kolkata Street Food Chronicles</div>
-          <div class="video-meta"><span>35 min</span><span>4K Cinematic</span></div>
+          <div class="video-cat">Indian Work (Hindi)</div>
+          <div class="video-title">Indian Creator Long-Form Edit (Hindi)</div>
+          <div class="video-meta">
+            <span>YouTube</span>
+            <span>Hindi</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="video-card" onclick="openVideoModal('Video/reel (13).mp4', 'Featured Brand Motion Showcase', 'BRAND FILM • 60FPS SHOWCASE', false)">
+        <div class="video-thumb">
+          <video class="thumb-img" preload="metadata" muted playsinline>
+            <source src="Video/reel (13).mp4#t=0.5" type="video/mp4">
+          </video>
+          <div class="thumb-icon">▶</div>
+        </div>
+        <div class="video-info">
+          <div class="video-cat">Brand Showcase</div>
+          <div class="video-title">Featured Brand Motion Showcase</div>
+          <div class="video-meta">
+            <span>60 FPS</span>
+            <span>HD Showcase</span>
+          </div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ── GRAPHIC DESIGN ── -->
+<!-- ── GRAPHIC DESIGN (Live Behance Projects) ── -->
 <section id="design">
   <div class="section-tag reveal">03 — Graphic Design</div>
   <h2 class="section-heading reveal reveal-delay-1">VISUAL <span class="red">DESIGN</span><br><span class="dim">PORTFOLIO.</span></h2>
   <div class="section-divider reveal reveal-delay-2"></div>
-  <p class="text-muted reveal reveal-delay-3" style="font-size:0.9rem;max-width:520px;margin-bottom:3rem;line-height:1.8;">Branding, ad creatives, social media designs, and more. Explore selected works from Behance and client projects.</p>
-  <div class="masonry reveal">
-    <div class="masonry-item">
-      <div class="design-img" style="height:280px;"><div class="design-img-inner" style="font-size:6rem;">BRAND</div><div class="design-overlay"><div class="design-cat">Branding</div><div class="design-name">Tech Startup Identity System</div><div class="design-year">2024</div></div></div>
-    </div>
-    <div class="masonry-item">
-      <div class="design-img" style="height:200px;"><div class="design-img-inner" style="font-size:4rem;">POST</div><div class="design-overlay"><div class="design-cat">Social Media</div><div class="design-name">Instagram Campaign Series</div><div class="design-year">2024</div></div></div>
-    </div>
-    <div class="masonry-item">
-      <div class="design-img" style="height:350px;"><div class="design-img-inner" style="font-size:5rem;">AD</div><div class="design-overlay"><div class="design-cat">Ad Creative</div><div class="design-name">Meta Performance Creative Pack</div><div class="design-year">2023</div></div></div>
-    </div>
-    <div class="masonry-item">
-      <div class="design-img" style="height:240px;"><div class="design-img-inner" style="font-size:5rem;">THUMB</div><div class="design-overlay"><div class="design-cat">Thumbnail Design</div><div class="design-name">YouTube Thumbnail Optimization</div><div class="design-year">2024</div></div></div>
-    </div>
-    <div class="masonry-item">
-      <div class="design-img" style="height:320px;"><div class="design-img-inner" style="font-size:4rem;">POSTER</div><div class="design-overlay"><div class="design-cat">Poster Design</div><div class="design-name">Event Poster Collection</div><div class="design-year">2023</div></div></div>
-    </div>
-    <div class="masonry-item">
-      <div class="design-img" style="height:220px;"><div class="design-img-inner" style="font-size:5rem;">LOGO</div><div class="design-overlay"><div class="design-cat">Branding</div><div class="design-name">Logo &amp; Visual Identity Suite</div><div class="design-year">2024</div></div></div>
-    </div>
-    <div class="masonry-item">
-      <div class="design-img" style="height:260px;"><div class="design-img-inner" style="font-size:4rem;">REEL</div><div class="design-overlay"><div class="design-cat">Social Media</div><div class="design-name">Reels Template Pack</div><div class="design-year">2023</div></div></div>
-    </div>
-    <div class="masonry-item">
-      <div class="design-img" style="height:300px;"><div class="design-img-inner" style="font-size:4rem;">BRAND</div><div class="design-overlay"><div class="design-cat">Branding</div><div class="design-name">Restaurant Brand Identity</div><div class="design-year">2024</div></div></div>
-    </div>
+  <p class="text-muted reveal reveal-delay-3" style="font-size:0.9rem;max-width:540px;margin-bottom:3rem;line-height:1.8;">High-CTR YouTube &amp; gaming thumbnails, minimalist brand identity work, and creative visual experiments — straight from Behance.</p>
+
+  <div class="design-grid reveal">
+    <a class="design-card" href="https://www.behance.net/gallery/184886181/Gaming-Thumbnails" target="_blank" rel="noopener noreferrer">
+      <div class="design-img">
+        <img src="https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/f02f53184886181.Y3JvcCw5NjIsNzUyLDEzOCw2Ng.jpg" alt="Gaming Thumbnails" loading="lazy" referrerpolicy="no-referrer">
+        <div class="design-overlay">
+          <div class="design-cat">Thumbnail Design • Gaming</div>
+          <div class="design-name">Gaming Thumbnails</div>
+          <div class="design-year">View Project on Behance →</div>
+        </div>
+      </div>
+    </a>
+
+    <a class="design-card" href="https://www.behance.net/gallery/152412973/THUMBNAILS" target="_blank" rel="noopener noreferrer">
+      <div class="design-img">
+        <img src="https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/0c7872152412973.Y3JvcCwxMzgwLDEwODAsMTc3LDA.jpg" alt="Thumbnails Collection" loading="lazy" referrerpolicy="no-referrer">
+        <div class="design-overlay">
+          <div class="design-cat">YouTube Optimization</div>
+          <div class="design-name">Thumbnails Collection</div>
+          <div class="design-year">View Project on Behance →</div>
+        </div>
+      </div>
+    </a>
+
+    <a class="design-card" href="https://www.behance.net/gallery/152412299/BRAND-WORK-AND-MINIMALISM" target="_blank" rel="noopener noreferrer">
+      <div class="design-img">
+        <img src="https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/a86d59152412299.Y3JvcCwzMDAwLDIzNDYsMCwzMjY.jpg" alt="Brand Work and Minimalism" loading="lazy" referrerpolicy="no-referrer">
+        <div class="design-overlay">
+          <div class="design-cat">Brand Identity • Minimalism</div>
+          <div class="design-name">Brand Work &amp; Minimalism</div>
+          <div class="design-year">View Project on Behance →</div>
+        </div>
+      </div>
+    </a>
+
+    <a class="design-card" href="https://www.behance.net/gallery/152412565/EXPERIMENTS" target="_blank" rel="noopener noreferrer">
+      <div class="design-img">
+        <img src="https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/bbded2152412565.Y3JvcCwzOTk5LDMxMjgsMCw1MzQ.jpg" alt="Visual Experiments" loading="lazy" referrerpolicy="no-referrer">
+        <div class="design-overlay">
+          <div class="design-cat">Visual Art • GFX</div>
+          <div class="design-name">Creative Experiments</div>
+          <div class="design-year">View Project on Behance →</div>
+        </div>
+      </div>
+    </a>
   </div>
-  <div style="margin-top:2rem;text-align:center;" class="reveal">
-    <a href="https://www.behance.net" target="_blank" rel="noopener noreferrer" class="btn-outline" style="display:inline-block;">
+
+  <div style="margin-top:2.5rem;text-align:center;" class="reveal">
+    <a href="https://www.behance.net/koushikdasgupta1" target="_blank" rel="noopener noreferrer" class="btn-outline" style="display:inline-block;">
       View Full Behance Portfolio →
     </a>
   </div>
@@ -419,7 +471,7 @@
   </div>
 </div>
 
-<!-- VIDEO LIGHTBOX MODAL -->
+<!-- VIDEO LIGHTBOX MODAL (Supports Local MP4 + YouTube Embeds) -->
 <div class="modal-overlay" id="video-modal">
   <div class="modal video-modal-box" id="video-modal-box">
     <button class="modal-close" onclick="closeVideoModal()" aria-label="Close video">✕</button>
@@ -427,6 +479,9 @@
     <h3 class="video-modal-title" id="video-modal-title"></h3>
     <div class="video-player-wrap" id="video-player-wrap">
       <video id="modal-video-el" controls playsinline></video>
+      <div class="yt-embed-wrap" id="yt-embed-wrap">
+        <iframe id="modal-yt-iframe" src="" title="YouTube Video Player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
       <div class="video-placeholder-msg" id="video-placeholder-msg">
         <p>Full video showcase available on request.</p>
         <a href="https://wa.me/918583933035?text=Hi%20Koushik%2C%20I%27d%20love%20to%20see%20more%20long-form%20work%20samples." target="_blank" rel="noopener noreferrer" class="btn-primary" style="display:inline-block;margin-top:1rem;">Request Full Reel on WhatsApp →</a>
@@ -650,13 +705,12 @@
         <div class="cal-text"><strong>Book a Free Discovery Call</strong>30-min strategy session — no commitment</div>
         <a class="cal-btn" href="https://wa.me/918583933035?text=Hi%20Koushik%2C%20I%27d%20like%20to%20book%20a%20free%2030-minute%20discovery%20call." target="_blank" rel="noopener noreferrer">Book Now →</a>
       </div>
-      <!-- Replace the href values below with Koushik's exact social profile URLs -->
       <div class="social-links">
-        <a class="social-link" href="https://instagram.com" target="_blank" rel="noopener noreferrer" title="Instagram" aria-label="Instagram">In</a>
-        <a class="social-link" href="https://youtube.com" target="_blank" rel="noopener noreferrer" title="YouTube" aria-label="YouTube">YT</a>
-        <a class="social-link" href="https://linkedin.com" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn">LI</a>
-        <a class="social-link" href="https://behance.net" target="_blank" rel="noopener noreferrer" title="Behance" aria-label="Behance">Be</a>
-        <a class="social-link" href="https://x.com" target="_blank" rel="noopener noreferrer" title="Twitter/X" aria-label="Twitter/X">X</a>
+        <a class="social-link" href="https://instagram.com/koushikongfx" target="_blank" rel="noopener noreferrer" title="Instagram" aria-label="Instagram">In</a>
+        <a class="social-link" href="https://youtu.be/mVZwpTc_-oE" target="_blank" rel="noopener noreferrer" title="YouTube Showreel" aria-label="YouTube Showreel">YT</a>
+        <a class="social-link" href="https://www.linkedin.com/in/koushik-dasgupta-99505632a" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn">LI</a>
+        <a class="social-link" href="https://www.behance.net/koushikdasgupta1" target="_blank" rel="noopener noreferrer" title="Behance" aria-label="Behance">Be</a>
+        <a class="social-link" href="https://discord.gg/3SBYjdCm" target="_blank" rel="noopener noreferrer" title="Discord" aria-label="Discord">DC</a>
       </div>
     </div>
     <form class="glass-card" id="contact-form" onsubmit="handleFormSubmit(event)">
