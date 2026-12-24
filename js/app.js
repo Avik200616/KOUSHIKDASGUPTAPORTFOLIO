@@ -1,3 +1,13 @@
+/* ── PORTFOLIO CONFIG (Edit here anytime) ── */
+const PORTFOLIO_CONFIG = {
+  /* Koushik's email receiving form briefs & discovery call bookings via FormSubmit (zero API key needed) */
+  RECIPIENT_EMAIL: 'koushiktbp007@gmail.com',
+
+  /* Optional: Paste Koushik's Calendly 30-min URL here once created (e.g. 'https://calendly.com/koushikdasgupta/30min').
+     When empty, clicking "Book Now" opens the built-in dark Discovery Call Scheduler modal automatically. */
+  CALENDLY_URL: ''
+};
+
 /* ── PRELOADER ── */
 (function(){
   const bar=document.getElementById('pre-bar');
@@ -214,6 +224,91 @@ if(videoModalEl){
   });
 }
 
+/* ── DISCOVERY CALL (Calendly Popup OR Built-in Scheduler Modal) ── */
+function openDiscoveryCall(){
+  const url=(PORTFOLIO_CONFIG.CALENDLY_URL||'').trim();
+  if(url && window.Calendly){
+    window.Calendly.initPopupWidget({url});
+    return;
+  }
+  if(url){
+    window.open(url,'_blank','noopener,noreferrer');
+    return;
+  }
+  const dateInput=document.getElementById('book-date');
+  if(dateInput){
+    const today=new Date().toISOString().split('T')[0];
+    dateInput.min=today;
+    if(!dateInput.value)dateInput.value=today;
+  }
+  document.getElementById('book-status').textContent='';
+  document.getElementById('booking-modal').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+
+function closeBookingModal(){
+  const m=document.getElementById('booking-modal');
+  if(m)m.classList.remove('open');
+  document.body.style.overflow='';
+}
+
+const bookingModalEl=document.getElementById('booking-modal');
+if(bookingModalEl){
+  bookingModalEl.addEventListener('click',function(e){
+    if(e.target===this)closeBookingModal();
+  });
+}
+
+async function handleBookingSubmit(e){
+  if(e)e.preventDefault();
+  const date=document.getElementById('book-date').value;
+  const time=document.getElementById('book-time').value;
+  const name=document.getElementById('book-name').value.trim();
+  const email=document.getElementById('book-email').value.trim();
+  const note=document.getElementById('book-note').value.trim();
+  const btn=document.getElementById('book-submit-btn');
+  const status=document.getElementById('book-status');
+
+  if(!date||!time||!name||!email||!note){
+    status.className='form-status error';
+    status.textContent='Please complete all fields to book your slot.';
+    return;
+  }
+
+  btn.disabled=true;
+  btn.textContent='Scheduling...';
+  status.className='form-status';
+  status.textContent='';
+
+  try{
+    const res=await fetch(`https://formsubmit.co/ajax/${PORTFOLIO_CONFIG.RECIPIENT_EMAIL}`,{
+      method:'POST',
+      headers:{'Content-Type':'application/json','Accept':'application/json'},
+      body:JSON.stringify({
+        _subject:`Discovery Call Request — ${name} (${date})`,
+        _template:'table',
+        _captcha:'false',
+        Type:'30-Min Discovery Call',
+        Name:name,
+        Email:email,
+        Date:date,
+        TimeSlot:time,
+        Topic:note
+      })
+    });
+    if(!res.ok)throw new Error('Request failed');
+    status.className='form-status';
+    status.textContent=`Request received for ${date} (${time}). Koushik will send your Google Meet invite shortly.`;
+    document.getElementById('booking-form').reset();
+  }catch(err){
+    status.className='form-status error';
+    status.textContent='Could not send right now — please email koushiktbp007@gmail.com directly.';
+  }finally{
+    btn.disabled=false;
+    btn.textContent='Confirm Discovery Call →';
+  }
+}
+
 /* ── MOBILE NAV ── */
 function toggleMobileNav(){
   const m=document.getElementById('mobile-nav');
@@ -278,8 +373,8 @@ if(caseModalEl){
   });
 }
 
-/* ── CONTACT FORM (Pre-filled WhatsApp Lead Delivery) ── */
-function handleFormSubmit(e){
+/* ── CONTACT FORM (Real In-Page Email Delivery via FormSubmit) ── */
+async function handleFormSubmit(e){
   if(e)e.preventDefault();
   const first=document.getElementById('first-name').value.trim();
   const last=document.getElementById('last-name').value.trim();
@@ -287,6 +382,7 @@ function handleFormSubmit(e){
   const service=document.getElementById('service').value;
   const budget=document.getElementById('budget').value;
   const brief=document.getElementById('brief').value.trim();
+  const btn=document.getElementById('contact-submit-btn');
   const status=document.getElementById('form-status');
 
   if(!first||!email||!service||!brief){
@@ -296,17 +392,37 @@ function handleFormSubmit(e){
   }
 
   const fullName=last?`${first} ${last}`:first;
-  const msg=`Hi Koushik! New Project Brief from your portfolio:%0A%0A`+
-    `*Name:* ${encodeURIComponent(fullName)}%0A`+
-    `*Email:* ${encodeURIComponent(email)}%0A`+
-    `*Service:* ${encodeURIComponent(service)}%0A`+
-    `*Budget:* ${encodeURIComponent(budget)}%0A`+
-    `*Brief:* ${encodeURIComponent(brief)}`;
-
-  window.open(`https://wa.me/918583933035?text=${msg}`,'_blank','noopener,noreferrer');
+  btn.disabled=true;
+  btn.textContent='Sending Brief...';
   status.className='form-status';
-  status.textContent='Opening WhatsApp with your project brief — Koushik will reply within 24 hours.';
-  document.getElementById('contact-form').reset();
+  status.textContent='';
+
+  try{
+    const res=await fetch(`https://formsubmit.co/ajax/${PORTFOLIO_CONFIG.RECIPIENT_EMAIL}`,{
+      method:'POST',
+      headers:{'Content-Type':'application/json','Accept':'application/json'},
+      body:JSON.stringify({
+        _subject:`New Project Brief — ${fullName} (${service})`,
+        _template:'table',
+        _captcha:'false',
+        Name:fullName,
+        Email:email,
+        Service:service,
+        Budget:budget,
+        ProjectBrief:brief
+      })
+    });
+    if(!res.ok)throw new Error('Request failed');
+    status.className='form-status';
+    status.textContent='Project brief sent! Koushik will get back to you within 24 hours.';
+    document.getElementById('contact-form').reset();
+  }catch(err){
+    status.className='form-status error';
+    status.textContent='Could not send right now — please email koushiktbp007@gmail.com directly.';
+  }finally{
+    btn.disabled=false;
+    btn.textContent='Send Project Brief →';
+  }
 }
 
 /* ── MAGNETIC BUTTONS (Desktop Only) ── */
@@ -338,6 +454,7 @@ document.addEventListener('keydown',e=>{
   if(e.key==='Escape'){
     closeCaseModal();
     closeVideoModal();
+    closeBookingModal();
     closeMobileNav();
   }
 });
